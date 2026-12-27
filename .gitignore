@@ -1,3 +1,100 @@
+
+# Python virtual environments
 .venv/
-__pycache__/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+
+# Python cache files
+__pycache__/
+*.py[codz]
+*$py.class
+*.so
+
+# Distribution and packaging
+.Python
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing and coverage
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+.hypothesis/
+nosetests.xml
+coverage.xml/
+
+# Flask
+instance/
+.webassets-cache
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+.spyderproject
+.spyproject
+.ropeproject
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tempCodeRunnerFile.py
+*.tmp
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Other Python tools
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+.pybuilder/
+.pyright/
+.pdm-python
+.pdm-build/
+.pixi/
+__pypackages__/
+.pyenv/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Marimo
+__marimo__/
+
